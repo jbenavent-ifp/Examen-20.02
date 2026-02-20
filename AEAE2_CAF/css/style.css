@@ -1,0 +1,146 @@
+@charset "UTF-8";
+/* CSS Document */
+
+body{
+    height: 1589px;
+    background: linear-gradient(to bottom left, pink 50%,ivory 50%);
+}
+
+.cap{
+    height: 589px;
+    width: 960px;
+    font-size: 4rem;
+    text-align: center;
+    font-family: Arial, Helvetica, sans-serif;
+    padding: 2rem;
+    margin: auto;
+}
+
+span{
+    color: grey;
+}
+
+iframe{
+    height: 100%;
+    width: 100%;
+    border: none;
+    top: -50px;
+    overflow: hidden;
+    align-content: center;
+}
+
+.cos{
+    height: 780px;
+    width: 960px;
+    margin: auto;
+    padding: 10px;
+}
+
+.cotxe {
+    background-color:white;
+    height: 240px;
+    width: 300px;
+    float: left;
+    margin-right: 20px;
+    margin-bottom: 20px;
+
+}
+
+.cotxe img{
+    height: 200px;
+    width: 300px;
+    margin-bottom: 11px;
+    opacity: 50%;
+}
+
+.cotxe img:hover{
+    opacity: 100%;
+}
+
+.cotxe:hover{
+    animation: 3s rotacio linear infinite;
+}
+
+@keyframes rotacio{
+    0%{
+        transform: rotate(0deg);
+    }
+    100%{
+        transform: rotate(360deg);
+    }
+}
+
+h2{
+    font-family: Arial, Helvetica, sans-serif;
+    color: grey;
+    font-size: 1rem;
+    font-weight: 200;
+    position: relative;
+    left: 10px;
+    
+}
+
+.peu{
+    height: 220px;
+    width: 100%;
+    text-align: center;
+}
+
+@media screen and (max-width: 1024px){
+
+    .cap{
+        width: 90%;
+        height: auto;
+    }
+
+    .cos{
+        width: 90%;
+        height: auto;
+    }
+
+    .cotxe{
+        width: 45%;
+        height: auto;
+    }
+
+    .cotxe img{
+        width: 100%;
+        height: auto;
+    }
+
+}
+
+@media screen and (max-width: 600px){
+
+    .cap{
+        width: 95%;
+        height: auto;
+        font-size: 2rem;
+    }
+
+    iframe{
+        height: 300px;
+    }
+
+    .cos{
+        width: 95%;
+        height: auto;
+    }
+
+    .cotxe{
+        width: 100%;
+        height: auto;
+        float: none;
+        margin-right: 0;
+    }
+
+    .cotxe img{
+        width: 100%;
+        height: auto;
+    }
+
+    body{
+        height: auto;
+    }
+
+}
